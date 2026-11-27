@@ -113,7 +113,11 @@ const swiperClients = new Swiper('.clients__swiper', {
 
 
 /*=============== CURRENT YEAR OF THE FOOTER ===============*/ 
+const textYear = document.getElementById('footer-date'), 
+      currentYear = new Date().getFullYear()
 
+// Each year it is updated to the current year
+textYear.textContent = currentYear
 
 /*=============== SHOW SCROLL UP ===============*/ 
 
